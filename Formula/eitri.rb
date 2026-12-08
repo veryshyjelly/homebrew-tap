@@ -2,28 +2,28 @@
 class Eitri < Formula
   desc "Competitive programming companion for the terminal"
   homepage "https://eitri.veryshyjelly.in"
-  version "1.1.1"
+  version "1.2.0"
   license "GPL-2.0-only"
 
   on_macos do
     on_arm do
-      url "https://github.com/veryshyjelly/eitri/releases/download/v1.1.1/eitri_1.1.1_darwin_arm64.tar.gz"
-      sha256 "2ce9c8b6270e2f3c789a97b56860166456f1a3f227a5b022aeeafb2fee0211c6"
+      url "https://github.com/veryshyjelly/eitri/releases/download/v1.2.0/eitri_1.2.0_darwin_arm64.tar.gz"
+      sha256 "e538b7543c32928132f78137b4df39dce9ccfc437400a8d19ee23b4d41f35156"
     end
     on_intel do
-      url "https://github.com/veryshyjelly/eitri/releases/download/v1.1.1/eitri_1.1.1_darwin_amd64.tar.gz"
-      sha256 "fe01146f4e68fba4e336d4fd4806fbab34ca77b8c2c420dc849a26c69f04ae15"
+      url "https://github.com/veryshyjelly/eitri/releases/download/v1.2.0/eitri_1.2.0_darwin_amd64.tar.gz"
+      sha256 "aa164cf1c53a596df5cd59a222f5dcfc5c76a9309e80c9b6545019789d2c0079"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/veryshyjelly/eitri/releases/download/v1.1.1/eitri_1.1.1_linux_arm64.tar.gz"
-      sha256 "f1325391e813b6c9040782eec92b0afc2376df2472f7db778ab03a14f3a003bf"
+      url "https://github.com/veryshyjelly/eitri/releases/download/v1.2.0/eitri_1.2.0_linux_arm64.tar.gz"
+      sha256 "7c854ba696af4eaa55b9624e687fd95bc34c63c534b7e06486da798942076738"
     end
     on_intel do
-      url "https://github.com/veryshyjelly/eitri/releases/download/v1.1.1/eitri_1.1.1_linux_amd64.tar.gz"
-      sha256 "85289aa22fde7853b6e0502aacb93e7d683c69803302967f8234638d5563687f"
+      url "https://github.com/veryshyjelly/eitri/releases/download/v1.2.0/eitri_1.2.0_linux_amd64.tar.gz"
+      sha256 "4e035ec1c875c73db754d1d95b41ff66a0db28d2c252b6fa74fb4d84e3222a3a"
     end
   end
 
